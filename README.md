@@ -18,7 +18,6 @@ Computer Engineering student at Al-Balqa Applied University and a 42 Amman stude
 | [Minitalk — 42 project](https://github.com/jmeltaha/minitalk) | Inter-process communication in C, transmitting messages using Unix signals. |
 | [Fract-ol — 42 project](https://github.com/jmeltaha/fract-ol) | Mandelbrot and Julia fractal visualization in C using MiniLibX and X11. |
 | [FixMate — Home Maintenance App](https://github.com/jmeltaha/maintanance-app) | Flutter mobile application for managing service requests and appointments. |
-| [IEEE CS Booking](https://github.com/jmeltaha/ieeecs-booking) | Web interface for IEEE Computer Society bookings. |
 
 ### Let's connect
 
