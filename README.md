@@ -14,6 +14,7 @@ Computer Engineering student at Al-Balqa Applied University and a 42 Amman stude
 | Project | Highlights |
 | :--- | :--- |
 | [Minishell — 42 team project](https://github.com/tolaykhamis/minishell) | C / POSIX shell, built with Tolay Khamis. My focus was the execution engine, pipelines, redirection, built-ins and signal handling. |
+| [Push_swap — 42 project](https://github.com/jmeltaha/push-swap) | Stack sorting in C using coordinate compression and binary radix sort. |
 | [Minitalk — 42 project](https://github.com/jmeltaha/minitalk) | Inter-process communication in C, transmitting messages using Unix signals. |
 | [Fract-ol — 42 project](https://github.com/jmeltaha/fract-ol) | Mandelbrot and Julia fractal visualization in C using MiniLibX and X11. |
 | [FixMate — Home Maintenance App](https://github.com/jmeltaha/maintanance-app) | Flutter mobile application for managing service requests and appointments. |
