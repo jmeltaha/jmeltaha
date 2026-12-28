@@ -14,7 +14,8 @@ Computer Engineering student at Al-Balqa Applied University and a 42 Amman stude
 | Project | Highlights |
 | :--- | :--- |
 | [Minishell — 42 team project](https://github.com/tolaykhamis/minishell) | C / POSIX shell, built with Tolay Khamis. My focus was the execution engine, pipelines, redirection, built-ins and signal handling. |
-| [Home Maintenance App](https://github.com/jmeltaha/maintanance-app) | Flutter mobile application for managing service requests and appointments. |
+| [Minitalk — 42 project](https://github.com/jmeltaha/minitalk) | Inter-process communication in C, transmitting messages using Unix signals. |
+| [FixMate — Home Maintenance App](https://github.com/jmeltaha/maintanance-app) | Flutter mobile application for managing service requests and appointments. |
 | [IEEE CS Booking](https://github.com/jmeltaha/ieeecs-booking) | Web interface for IEEE Computer Society bookings. |
 
 ### Let's connect
