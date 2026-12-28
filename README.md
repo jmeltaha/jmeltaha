@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Joud Meltaha
 
-<!--
-**jmeltaha/jmeltaha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student at Al-Balqa Applied University and a 42 Amman student. I enjoy working at the intersection of systems programming, networking and embedded technology.
 
-Here are some ideas to get you started:
+### Technical focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Systems:** C, C++, Linux, POSIX, Git
+- **Networking:** transport protocols, client/server programming, network fundamentals
+- **Embedded & IoT:** ESP32, MQTT, hardware/software integration
+- **Interests:** cybersecurity, infrastructure, cloud and automation
+
+### Selected projects
+
+| Project | Highlights |
+| :--- | :--- |
+| [Minishell — 42 team project](https://github.com/tolaykhamis/minishell) | C / POSIX shell, built with Tolay Khamis. My focus was the execution engine, pipelines, redirection, built-ins and signal handling. |
+| [Home Maintenance App](https://github.com/jmeltaha/maintanance-app) | Flutter mobile application for managing service requests and appointments. |
+| [IEEE CS Booking](https://github.com/jmeltaha/ieeecs-booking) | Web interface for IEEE Computer Society bookings. |
+
+### Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/joudm/) · [GitHub repositories](https://github.com/jmeltaha?tab=repositories)
